@@ -1,0 +1,20 @@
+[client]
+# 隐藏右上角工具栏菜单 (Deploy, Rerun, Settings等开发者菜单)
+toolbarMode = "minimal"
+# 关闭错误详情堆栈, 给最终用户更干净的界面
+showErrorDetails = true
+
+[ui]
+hideTopBar = false
+
+[theme]
+# 深色专业交易终端主题
+base = "dark"
+primaryColor = "#00d4ff"
+backgroundColor = "#0e1117"
+secondaryBackgroundColor = "#161a25"
+textColor = "#e6edf3"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

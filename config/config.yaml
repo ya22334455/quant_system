@@ -1,0 +1,55 @@
+# Database configuration
+database:
+  type: "sqlite"
+  path: "data/quant_system.db"
+
+# Data sources
+data_source:
+  primary: "akshare"
+  backup: "tushare"
+
+# Trading parameters
+trading:
+  commission: 0.0002  #万分之2
+  tax: 0.0005         # 卖出印花税 万分之5
+  slippage: 0.001     # 滑点 万分之10
+  start_capital: 100000
+
+# ETF pool
+etf_pool:
+  - code: "510300"
+    name: "沪深300ETF"
+  - code: "510500"
+    name: "中证500ETF"
+  - code: "159915"
+    name: "创业板ETF"
+  - code: "588000"
+    name: "科创50ETF"
+  - code: "512760"
+    name: "芯片ETF"
+  - code: "515000"
+    name: "科技ETF"
+  - code: "512880"
+    name: "证券ETF"
+  - code: "512690"
+    name: "酒ETF"
+  - code: "159928"
+    name: "消费ETF"
+  - code: "518880"
+    name: "黄金ETF"
+  - code: "511880"
+    name: "银华日利"
+
+# Index codes for market environment
+market_indices:
+  - code: "000300"
+    name: "沪深300"
+  - code: "000905"
+    name: "中证1000"
+  - code: "399006"
+    name: "创业板指"
+
+# Logging
+logging:
+  level: "INFO"
+  format: "{time:YYYY-MM-DD HH:mm:ss} | {level: <8} | {name}:{function}:{line} - {message}"

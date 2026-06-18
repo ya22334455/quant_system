@@ -1,0 +1,4 @@
+# FastAPI 后端依赖 (Vue 前端的数据接口)
+# 安装: pip install --user -r requirements-api.txt
+fastapi>=0.110
+uvicorn[standard]>=0.27

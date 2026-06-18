@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE (保留.idea但忽略其频繁变动的状态文件)
+.idea/claudeCodeTabState.xml
+
+# 前端依赖与构建缓存
+node_modules/
+frontend/.vite/
+frontend/vite*.log
+dist/
+
+# 运行时产物 (日志/导出, 不进版本库)
+logs/*.log
+logs/*.csv
+logs/*.txt
+logs/trading_plans/
+
+# 临时输出
+*.tmp
+*.zip
+# 数据目录，不上传
+data/
+tushare-data-master/
+
+# 改历史的临时工具，不上传
+git_filter_repo.py
+mailmap.txt
